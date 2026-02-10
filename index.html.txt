@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>KMP Studio</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        h1 { color: #222; }
+    </style>
+</head>
+<body>
+    <h1>سلام! این سایت KMP Studio است</h1>
+    <p>به زودی نمونه کارها و پروژه‌ها اضافه می‌شود.</p>
+</body>
+</html>
